@@ -1,6 +1,37 @@
 [
   {
     "title": "Advances in Historical Aerial Image Analysis: Boosting SfM Pipelines with Learned Models",
+    "excerpt": "At ISPRS 2026 we present an open-source COLMAP-based SfM pipeline that integrates learned models into several processing steps for historical aerial images, and compare it against HSfM on 28 images of Gran Campo Nevado, where it yields a smaller reprojection error, about 9 times more tie-points and smaller DEM differences over stable terrain.",
+    "media": "assets/flythrough_rec_gcp_candidates_short_comp.mov",
+    "mediaType": "video",
+    "date": "2026-06-08",
+    "href": "articles/EGU26_elev-change.md",
+    "height": 550,
+    "layout": "media-left",
+    "mediaBoxW": 550,
+    "mediaBoxH": 550,
+    "mobileMaxVH": 50,
+    "presentation": "assets/posters/ISPRS_26_presentation.pdf",
+    "tag": "research"
+  },
+  {
+    "title": "Long-term glacier elevation change at Gran Campo Nevado since 1945 ",
+    "excerpt": "For the 2026 EGU conference we present further developments of this work: an open-source SfM pipeline with learned feature matching (SuperPoint, LightGlue) applied to historical aerial photos of Gran Campo Nevado (Chile), validated against a 2020 Pléiades DEM and HSfM, to quantify glacier elevation change since 1945.",
+    "media": "assets/glacier_change.png",
+    "mediaType": "image",
+    "date": "2026-05-03",
+    "href": "articles/EGU26_elev-change.md",
+    "height": 550,
+    "layout": "media-left",
+    "mediaBoxW": 550,
+    "mediaBoxH": 550,
+    "mobileMaxVH": 50,
+    "presentation": "assets/posters/EGU_26_ElevChange.pdf",
+    "conferenceAbstract": "https://meetingorganizer.copernicus.org/EGU26/EGU26-17927.html",
+    "tag": "research"
+  },
+  {
+    "title": "Advances in Historical Aerial Image Analysis: Boosting SfM Pipelines with Learned Models",
     "excerpt": "For 2025s EGU conference we present initial experiments applying learned feature extractors/ matchers (e.g., SuperPoint, ALIKE, SuperGlue, LoFTR) to strengthen SfM on scanned historical aerial photos. Images are recorded in 1980 during the Chile-60 flights over the Grey & Dickson glacier and Cordon Mariano Moreno (Patagonia, Chile).",
     "media": "assets/post_4_ani.mp4",
     "mediaType": "video",
